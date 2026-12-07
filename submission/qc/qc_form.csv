@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,frames 0..479,pass,EYE_AGGREGATE_MISMATCH-022061eee0,"480/480 frame enum hop le, eye tong hop khop eye_left/eye_right sau khi sua",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A2,g01-c1,frames 0..479,pass,MANUAL-c1r2-eye-169-189,"Nguong open/half/closed nhat quan, kappa eye = 0.927 giua 2 annotator",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A3,g01-c1,frames 0..479,pass,,Khong co kinh ram/khau trang trong c1; nham mat dat gaze=unknown + occlusion,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A4,g01-c1,clips.csv g01-c1,pass,,"modality=synthetic_rgb ghi dung trong manifest, khong goi la NIR",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A5,g01-c1,"frames 18..33,140..147,278..293,468..479",pass,UNKNOWN_NO_REASON-51649b2cf5,55 frame unknown deu co review_reason (asymmetric/occlusion) va can_review=true,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A6,g01-c1,"f00024,f00143,f00292",pass,BAD_GROUP-b918e0310d,"3 anh tong hop du 150 diem (ID 0..49), face box + 7 cum cung group_id",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A7,g01-c1,"f00024,f00143,f00292",pass,,"Dong thuan NME=0.0051 (0/150 loi), Geometry Checker 0 flag",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A8,g01-c1,g01-c1,pass,,"driver_id=drv-g01, role=driver, license CC0-synthetic perm-synth-0001",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B1,g01-c1,"events 18..33,278..293,305..479",pass,,Ca 3 su kien eyes_closed nam trong 0..479 tren visible_track=1,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B2,g01-c1,"events 18..33,278..293,305..479",pass,,"Thoi luong 16, 16, 175 frame deu >= 16 frame (>0.5s @30fps)",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B3,g01-c1,"events 18..33,278..293,305..479",pass,,"Bien khop tIoU=1.0 (start_err=0, end_err=0) giua A va D",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B4,g01-c1,frames 71..109,pass,ADJUDICATION-c1-mouth-71-109,"Da phan xu doan 71..109 la talk (khong phai yawn), du 3 eyes_closed",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B5,g01-c1,g01-c1,pass,,"Khong co su kien cung loai chong lap, export da luu day du",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B6,g01-c1,frames 305..479,pass,,Su kien cham bien cuoi 305..479 (175f >= 16f) xu ly dung,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B7,g01-c1,work/after events.csv,pass,,events.csv khop states.csv va sha256 export after,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A6,g01-c1r,g01-c1r_lapa_3955689260_0.jpg,pass,,"1 face box + 7 cum du 50 diem cung group_id=8, du visible toi thieu",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A7,g01-c1r,g01-c1r_lapa_3955689260_0.jpg,pass,,"Mat nghieng gan dung tam (336,348), Geometry Checker 0 flag",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A8,g01-c1r,g01-c1r,pass,,"role=driver tren mat trung tam, LaPa-non-commercial-teaching",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A1,g01-c2,frames 0..479,pass,,"480/480 frame enum hop le, 0 schema/aggregate error",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A2,g01-c2,frames 0..479,pass,,Trang thai eye_left/eye_right/eye nhat quan,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A3,g01-c2,frames 118..125,pass,UNKNOWN_NO_REASON-59993271b3,"Doan che khuat 118..125 dat unknown + review_reason=occlusion, khong doan mo",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A4,g01-c2,clips.csv g01-c2,pass,,"modality=simulated_gray ghi trung thuc, khong ghi la NIR",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A5,g01-c2,frames 118..125,pass,UNKNOWN_NO_REASON-47eee6f307,Da bat review_reason=occlusion va can_review=true cho 118..125,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A6,g01-c2,"f00057,f00179,f00274",pass,BAD_GROUP-e3ed9adecb,"3 anh tong hop du 150 diem, da sua group_id=1 chung voi face box",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A7,g01-c2,"f00057,f00179,f00274",pass,,"Toa do 150 diem nam trong khung, Geometry Checker 0 flag",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A8,g01-c2,g01-c2,pass,MISSING_DRIVER-2b39a6432c,"Da dien driver_id=drv-g01 tren track face_state, perm-synth-0001",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B1,g01-c2,frames 0..479,pass,,Khong co event vuot pham vi clip,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B2,g01-c2,"frames 20..30,267..295",pass,EVENT_DURATION-356c578ac4,Doan gaze=phone 267..295 (29f < 30f) da dat phone_event=false dung nguong,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B3,g01-c2,frames 267..295,pass,,Bien state gaze=phone 267..295 kiem tra tren video chinh xac,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B4,g01-c2,frames 20..30,pass,EVENT_STATE_CONFLICT-ad26acd7d0,"Da xoa phone_event sai o 20..30 (chi cam dien thoai, gaze=road)",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B5,g01-c2,g01-c2,pass,,"Khong co event chong lap, export after sach flag",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B6,g01-c2,frames 118..125,pass,,"Frame 118..125 che khuat giu event=unknown, khong noi event qua unknown",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B7,g01-c2,work/after,pass,,states.csv va events.csv nhat quan voi sha256 export after,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A6,g01-c2r,g01-c2r_lapa_9241149237_0.jpg,pass,VISIBILITY_MIN-a27e2b58aa,"Group_id=1, mat sau kinh ram dat outside+sunglasses, long may occluded+sunglasses (FP da xac nhan)",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A7,g01-c2r,g01-c2r_lapa_9241149237_0.jpg,pass,,"Gan dung mat tam (262,302), Geometry Checker 0 flag",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A8,g01-c2r,g01-c2r,pass,,"face_uid=g01-c2r-drv, role=driver, LaPa-non-commercial-teaching",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A1,g01-c3,frames 0..479,pass,,"480/480 frame enum hop le, 0 flag tren video c3",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A2,g01-c3,frames 0..479,pass,,Nguong eye open/half/closed va tong hop eye dung,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A3,g01-c3,g01-c3_f00170.png,pass,VISIBILITY_MIN-bac52473f4,Tay che mat trai: 8 diem occluded + reason=hand co can cu (FP da xac nhan),Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A4,g01-c3,clips.csv g01-c3,pass,,modality=synthetic_rgb ghi dung trong manifest,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A5,g01-c3,frames 0..479,pass,,Cac truong review_reason va can_review nhat quan,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A6,g01-c3,"f00095,f00170,f00217",pass,VISIBILITY_MIN-bac52473f4,"3 anh tong hop du 150 diem, group_id hop le, visibility_reason=hand day du",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A7,g01-c3,"f00095,f00170,f00217",pass,,"Vi tri diem chinh xac, Geometry Checker 0 flag",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A8,g01-c3,g01-c3,pass,,"driver_id=drv-g01, face_uid=g01-c3-drv, perm-synth-0001",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B1,g01-c3,event yawn 282..311,pass,,Su kien yawn 282..311 nam trong 0..479 tren visible_track=1,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B2,g01-c3,event yawn 282..311,pass,,Thoi luong 30 frame = 1.0s dat nguong >= 30 frame,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B3,g01-c3,event yawn 282..311,pass,,"true tai 282, false tai 312 (end+1), khop mouth=yawn",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B4,g01-c3,frames 0..479,pass,,Khong sot hoac thua su kien,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B5,g01-c3,g01-c3,pass,,Khong chong lap su kien,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B6,g01-c3,frames 0..479,pass,,"Xu ly occlusion nhat quan, khong noi event qua unknown",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+B,B7,g01-c3,work/after events.csv,pass,,events.csv khop states.csv va sha256 export after,Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A6,g01-c3r,g01-c3r_lapa_3499930831_0.jpg,pass,,"1 face box + 7 cum du 50 diem cung group_id, bieu cam ha mieng",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A7,g01-c3r,g01-c3r_lapa_3499930831_0.jpg,pass,,"Gan dung mat tam (343,394), moitrong nam trong moingoai, Geometry Checker 0 flag",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394
+A,A8,g01-c3r,g01-c3r,pass,,"face_uid=g01-c3r-drv, role=driver, LaPa-non-commercial-teaching",Anhnhv13,2026-12-07T22:45:00+07:00,68483fe04394

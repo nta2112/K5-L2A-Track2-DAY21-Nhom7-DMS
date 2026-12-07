@@ -1,0 +1,12 @@
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 116, systemic: true}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 400, systemic: true}
+  - {name: B_events, sample_n: 5, confirmed_errors: 2, critical_unresolved: 0}
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: false
+review_complete: true
+notes:
+  - "Before rework: 26 automatic flags (11 errors, 15 review); 25 confirmed/fixed, 1 false_positive (VISIBILITY_MIN on g01-c3_f00170)."
+  - "g01-c2 had empty driver_id across 480 frames and 4 landmark images with group_id=0; g01-c1 had incomplete landmark export (124/200 pts) and 7 state/reason flags."

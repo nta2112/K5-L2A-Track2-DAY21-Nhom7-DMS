@@ -1,0 +1,13 @@
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 0}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 0}
+  - {name: B_events, sample_n: 4, confirmed_errors: 0, critical_unresolved: 0}
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+notes:
+  - "After rework: 1440/1440 state frames, 600/600 landmark points (12 faces), 4 confirmed events; 0 blockers, 0 errors."
+  - "All 3 remaining review flags (VISIBILITY_MIN on g01-c2r brows under sunglasses frame and g01-c3_f00170 left eye under hand) verified as false_positive."
+  - "Overlap c1 vs c1-r2 adjudicated by reviewer (yawn vs talk on frames 71-109 resolved to talk, yawn_event=false)."
