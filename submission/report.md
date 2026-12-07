@@ -33,7 +33,7 @@ Bản gán độc lập (g01-c1-r2, 480 frame và 3 ảnh tổng hợp = 150 đi
 - Landmark: 150/150 điểm nằm trong dung sai (+-5 px cho visible), 0 lỗi trạng thái, NME = 0.0051 (sai lệch trung bình 0.98 đến 1.49 px).
 - Sự kiện: Khớp 3/3 sự kiện eyes_closed với tIoU = 1.0 và sai lệch biên 0 frame; lệch 1 sự kiện yawn ở frame 71..109 (Precision = 0.75, Recall = 1.00, F1 = 0.857).
 - Trạng thái frame: eyes_closed_event và phone_event = 100%; gaze = 99.3%; eye= 95.6% (kappa = 0.927); head = 93.5%; mouth = 85.6% (kappa = 0.461).
-- Phân xử: Bất đồng chính nằm ở đoạn frame 71..109 (An gán mouth=talk, yawn_event=false; Phong gán mouth=yawn, yawn_event=true) và 332..359 (other_open vs yawn, 28 frame < 30 frame). Việt Anh (reivewer) xem lại video c1 và cho rằng từ 71..109 miệng mở nhịp nói chuyện, mắt mở bình thường, không phải hành vi ngáp kéo dài, nên giữ nhãn talk và yawn_event=false của bản after làm tham chiếu.
+- Phân xử: Bất đồng chính nằm ở đoạn frame 71..109 (A gán mouth=talk, yawn_event=false; D gán mouth=yawn, yawn_event=true) và 332..359 (other_open vs yawn, 28 frame < 30 frame). C xem lại video c1 và cho rằng từ 71..109 miệng mở nhịp nói chuyện, mắt mở bình thường, không phải hành vi ngáp kéo dài, nên giữ nhãn talk và yawn_event=false của bản after làm tham chiếu.
 
 ## 5. Kết quả Bonus Hướng A (Geometry Checker)
 

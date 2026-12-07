@@ -37,7 +37,7 @@ python -m dms_lab.student_extensions.run --module dms_lab.student_extensions.geo
 
 | Thành viên | Đóng góp |
 |---|---|
-| Nguyễn Trường An | Gán nhãn clip g01-c1 và 4 ảnh landmark c1/c1r, sửa lỗi tổng hợp trạng thái mắt và lý do unknown, gom bài và chạy pipeline QC, phát triển bonus Geometry Checker và viết báo cáo. |
+| A | Gán nhãn clip g01-c1 và 4 ảnh landmark c1/c1r, sửa lỗi tổng hợp trạng thái mắt và lý do unknown, gom bài và chạy pipeline QC, phát triển bonus Geometry Checker và viết báo cáo. |
 | B | Gán nhãn clip g01-c2 và 4 ảnh landmark c2/c2r, bổ sung driver_id, gộp group cho 4 ảnh landmark và chỉnh lại sự kiện phone theo ngưỡng 30 frame. |
-| C | Gán nhãn clip g01-c3 và 4 ảnh landmark c3/c3r, xử lý ca che khuất mắt do tay trên ảnh f00170 và ảnh biểu cảm thật LaPa c3r. |
-| D | Gán nhãn độc lập bản overlap g01-c1-r2 (video c1 và 3 ảnh tổng hợp), sửa xung đột sự kiện đầu clip, rà soát flag trên CVAT, phân xử bất đồng và điền review_log.csv. |
+| C | Gán nhãn clip g01-c3 và 4 ảnh landmark c3/c3r, xử lý ca che khuất mắt do tay trên ảnh f00170 và ảnh biểu cảm thật LaPa c3r. Review và kiểm thử lỗi và phân xử bất đồng và viết báo cáo |
+| D | Gán nhãn độc lập bản overlap g01-c1-r2 (video c1 và 3 ảnh tổng hợp), sửa xung đột sự kiện đầu clip, rà soát flag trên CVAT. Review và viết báo cáo.|
